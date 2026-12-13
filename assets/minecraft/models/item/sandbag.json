@@ -1,7 +1,88 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "credit": "Sandbag 3D Model for Eaglercraft 26.3",
   "textures": {
-    "all": "minecraft:item/sandbag"
+    "0": "minecraft:item/sandbag",
+    "particle": "minecraft:item/sandbag"
+  },
+  "elements": [
+    {
+      "name": "bottom_left",
+      "from":,
+      "to":,
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"},
+        "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "bottom_right",
+      "from":,
+      "to":,
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"},
+        "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "top_center",
+      "from":,
+      "to":,
+      "rotation": {"angle": 0, "axis": "y", "origin":},
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"},
+        "down": {"uv":, "texture": "#0"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation":,
+      "translation":,
+      "scale":
+    },
+    "thirdperson_lefthand": {
+      "rotation":,
+      "translation":,
+      "scale":
+    },
+    "firstperson_righthand": {
+      "rotation":,
+      "translation":,
+      "scale":
+    },
+    "firstperson_lefthand": {
+      "rotation":,
+      "translation":,
+      "scale":
+    },
+    "ground": {
+      "translation":,
+      "scale":
+    },
+    "gui": {
+      "rotation":,
+      "translation":,
+      "scale":
+    },
+    "head": {
+      "translation":
+    },
+    "fixed": {
+      "rotation":,
+      "translation":,
+      "scale":
+    }
   }
 }
-
