@@ -1,0 +1,83 @@
+{
+  "credit": "Sandbag 3D Model for Eaglercraft 26.3",
+  "textures": {
+    "0": "minecraft:item/sandbag",
+    "particle": "minecraft:item/sandbag"
+  },
+  "elements": [
+    {
+      "name": "bottom_left",
+      "from": [0.0, 0.0, 4.0],
+      "to": [8.0, 5.0, 12.0],
+      "faces": {
+        "north": {"uv": [1.0, 10.0, 7.0, 14.0], "texture": "#0"},
+        "east": {"uv": [1.0, 10.0, 7.0, 14.0], "texture": "#0"},
+        "south": {"uv": [1.0, 10.0, 7.0, 14.0], "texture": "#0"},
+        "west": {"uv": [1.0, 10.0, 7.0, 14.0], "texture": "#0"},
+        "up": {"uv": [1.0, 10.0, 7.0, 14.0], "texture": "#0"},
+        "down": {"uv": [1.0, 10.0, 7.0, 14.0], "texture": "#0"}
+      }
+    },
+    {
+      "name": "bottom_right",
+      "from": [8.0, 0.0, 4.0],
+      "to": [16.0, 5.0, 12.0],
+      "faces": {
+        "north": {"uv": [9.0, 10.0, 15.0, 14.0], "texture": "#0"},
+        "east": {"uv": [9.0, 10.0, 15.0, 14.0], "texture": "#0"},
+        "south": {"uv": [9.0, 10.0, 15.0, 14.0], "texture": "#0"},
+        "west": {"uv": [9.0, 10.0, 15.0, 14.0], "texture": "#0"},
+        "up": {"uv": [9.0, 10.0, 15.0, 14.0], "texture": "#0"},
+        "down": {"uv": [9.0, 10.0, 15.0, 14.0], "texture": "#0"}
+      }
+    },
+    {
+      "name": "top_center",
+      "from": [4.0, 5.0, 4.0],
+      "to": [12.0, 10.0, 12.0],
+      "faces": {
+        "north": {"uv": [5.0, 5.0, 11.0, 9.0], "texture": "#0"},
+        "east": {"uv": [5.0, 5.0, 11.0, 9.0], "texture": "#0"},
+        "south": {"uv": [5.0, 5.0, 11.0, 9.0], "texture": "#0"},
+        "west": {"uv": [5.0, 5.0, 11.0, 9.0], "texture": "#0"},
+        "up": {"uv": [5.0, 5.0, 11.0, 9.0], "texture": "#0"},
+        "down": {"uv": [5.0, 5.0, 11.0, 9.0], "texture": "#0"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [75.0, 45.0, 0.0],
+      "translation": [0.0, 2.5, 0.0],
+      "scale": [0.375, 0.375, 0.375]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [75.0, 45.0, 0.0],
+      "translation": [0.0, 2.5, 0.0],
+      "scale": [0.375, 0.375, 0.375]
+    },
+    "firstperson_righthand": {
+      "rotation": [0.0, 45.0, 0.0],
+      "translation": [0.0, 2.0, 0.0],
+      "scale": [0.4, 0.4, 0.4]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0.0, 225.0, 0.0],
+      "translation": [0.0, 2.0, 0.0],
+      "scale": [0.4, 0.4, 0.4]
+    },
+    "ground": {
+      "translation": [0.0, 3.0, 0.0],
+      "scale": [0.5, 0.5, 0.5]
+    },
+    "head": {
+      "translation": [0.0, 14.5, 0.0],
+      "scale": [1.0, 1.0, 1.0]
+    },
+    "fixed": {
+      "rotation": [-90.0, 0.0, 0.0],
+      "translation": [0.0, 0.0, -4.0],
+      "scale": [1.0, 1.0, 1.0]
+    }
+  }
+}
